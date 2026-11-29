@@ -1,6 +1,6 @@
 # 第1章 DialogueStateRepository 的作用
 
-`DialogueState` 只存在于一次请求的内存中。为了在下一次请求到来时继续使用之前的对话上下文，需要将它保存到数据库。
+`DialogueState` 只存在于一次请求的内存中。为了在下一次请求到来时继续使用之前的对话上下文，需要将它保存到数据库。  
 
 `DialogueStateRepository` 负责对话状态的读取和保存，对外提供以下两个方法：
 
